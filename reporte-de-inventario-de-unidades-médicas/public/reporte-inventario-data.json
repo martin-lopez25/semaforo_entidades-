@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "03/12/2026 16:30",
+  "lastUpdated": "03/12/2026 17:30",
   "entities": [
     {
       "id": "MICHOACAN DE OCAMPO",
@@ -3741,7 +3741,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "03/12/2026 16:30"
+      "ultimaFechaRegistro": "03/12/2026 17:30"
     },
     {
       "id": "inc-2",
@@ -3753,7 +3753,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "03/12/2026 16:30"
+      "ultimaFechaRegistro": "03/12/2026 17:30"
     }
   ]
 }
