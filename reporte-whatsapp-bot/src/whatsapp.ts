@@ -25,7 +25,7 @@ export async function connectWhatsApp(authDirectory: string): Promise<WASocket> 
   const socket = makeWASocket({ auth: state, logger });
   socket.ev.on('creds.update', saveCreds);
 
-  await new Promise<void>((resolve, reject) => {
+  return new Promise<WASocket>((resolve, reject) => {
     const onConnectionUpdate = ({ connection, lastDisconnect, qr }: { connection?: string; lastDisconnect?: { error?: unknown }; qr?: string }) => {
       if (qr) {
         console.log('\nEscanea este QR con el numero exclusivo del reporte:\n');
@@ -33,11 +33,13 @@ export async function connectWhatsApp(authDirectory: string): Promise<WASocket> 
       }
       if (connection === 'open') {
         console.log('WhatsApp del reporte conectado.');
-        resolve();
+        resolve(socket);
       }
       if (connection === 'close') {
         const statusCode = (lastDisconnect?.error as Boom | undefined)?.output?.statusCode;
-        if (statusCode !== DisconnectReason.loggedOut) {
+        if (statusCode === DisconnectReason.restartRequired) {
+          connectWhatsApp(authDirectory).then(resolve, reject);
+        } else if (statusCode !== DisconnectReason.loggedOut) {
           reject(new Error('La conexion de WhatsApp se cerro; reinicia el proceso para reconectar.'));
         } else {
           reject(new Error('La sesion de WhatsApp fue cerrada. Elimina auth_reporte y escanea un QR nuevo.'));
@@ -46,8 +48,6 @@ export async function connectWhatsApp(authDirectory: string): Promise<WASocket> 
     };
     socket.ev.on('connection.update', onConnectionUpdate);
   });
-
-  return socket;
 }
 
 export function groupJid(value: string): string {
