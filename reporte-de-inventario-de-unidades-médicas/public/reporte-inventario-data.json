@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "27/11/2026 16:30",
+  "lastUpdated": "03/12/2026 09:30",
   "entities": [
     {
       "id": "BAJA CALIFORNIA",
@@ -155,6 +155,15 @@
       "inventarioCompleto": 18.0
     },
     {
+      "id": "TABASCO",
+      "entidad": "TABASCO",
+      "metaClues": 19,
+      "cluesConInventario": 19,
+      "cluesMedicamentos": 19,
+      "cluesMaterialCuracion": 19,
+      "inventarioCompleto": 19.0
+    },
+    {
       "id": "TAMAULIPAS",
       "entidad": "TAMAULIPAS",
       "metaClues": 18,
@@ -173,6 +182,15 @@
       "inventarioCompleto": 12.0
     },
     {
+      "id": "VERACRUZ DE IGNACIO DE LA LLAVE",
+      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
+      "metaClues": 55,
+      "cluesConInventario": 55,
+      "cluesMedicamentos": 55,
+      "cluesMaterialCuracion": 55,
+      "inventarioCompleto": 55.0
+    },
+    {
       "id": "ZACATECAS",
       "entidad": "ZACATECAS",
       "metaClues": 17,
@@ -182,55 +200,27 @@
       "inventarioCompleto": 17.0
     },
     {
-      "id": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "metaClues": 55,
-      "cluesConInventario": 54,
-      "cluesMedicamentos": 54,
-      "cluesMaterialCuracion": 54,
-      "inventarioCompleto": 54.0
-    },
-    {
-      "id": "TABASCO",
-      "entidad": "TABASCO",
-      "metaClues": 19,
-      "cluesConInventario": 18,
-      "cluesMedicamentos": 18,
-      "cluesMaterialCuracion": 18,
-      "inventarioCompleto": 18.0
-    },
-    {
       "id": "MEXICO",
       "entidad": "MEXICO",
       "metaClues": 70,
-      "cluesConInventario": 65,
-      "cluesMedicamentos": 65,
-      "cluesMaterialCuracion": 65,
-      "inventarioCompleto": 65.0
+      "cluesConInventario": 68,
+      "cluesMedicamentos": 68,
+      "cluesMaterialCuracion": 68,
+      "inventarioCompleto": 68.0
     },
     {
       "id": "OAXACA",
       "entidad": "OAXACA",
       "metaClues": 37,
-      "cluesConInventario": 33,
-      "cluesMedicamentos": 33,
-      "cluesMaterialCuracion": 33,
-      "inventarioCompleto": 33.0
+      "cluesConInventario": 35,
+      "cluesMedicamentos": 35,
+      "cluesMaterialCuracion": 35,
+      "inventarioCompleto": 35.0
     }
   ],
   "notReported": [
     {
       "id": "nr-1",
-      "clues": "MCIMB000226",
-      "nombreUnidad": "TEPEXPAN DR. GUSTAVO BAZ PRADA",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-2",
       "clues": "MCIMB000914",
       "nombreUnidad": "H.G. DR.SALVADOR GONZÁLEZ HERREJON",
       "entidad": "MEXICO",
@@ -240,17 +230,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-3",
-      "clues": "MCIMB001515",
-      "nombreUnidad": "HOSPITAL GENERAL DE CHALCO",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-4",
+      "id": "nr-2",
       "clues": "MCIMB006946",
       "nombreUnidad": "H.G. DR. NICOLÁS SAN JUAN",
       "entidad": "MEXICO",
@@ -260,37 +240,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-5",
-      "clues": "MCIMB010294",
-      "nombreUnidad": "HOSPITAL MUNICIPAL MALINALCO PEDRO ASCENCIO DE ALQUISIRAS",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-6",
-      "clues": "OCIMB000350",
-      "nombreUnidad": "HC HOSPITAL INTEGRAL COMUNITARIO CHALCATONGO",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-7",
-      "clues": "OCIMB000490",
-      "nombreUnidad": "HG HUAJUAPAN ENF. MARÍA DEL PILAR SÁNCHEZ VILLAVICENCIO",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-8",
+      "id": "nr-3",
       "clues": "OCIMB001844",
       "nombreUnidad": "HG CUICATLAN DR. ALBERTO VARGAS MERINO",
       "entidad": "OAXACA",
@@ -300,30 +250,10 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-9",
+      "id": "nr-4",
       "clues": "OCIMB009071",
       "nombreUnidad": "HG PUTLA AMIGO DE LA NIÑEZ Y DE LA MADRE",
       "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-10",
-      "clues": "TCIMB000791",
-      "nombreUnidad": "HOSPITAL REGIONAL DE ALTA ESPECIALIDAD DR. JUAN GRAHAM CASASUS",
-      "entidad": "TABASCO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-11",
-      "clues": "VZIMB006315",
-      "nombreUnidad": "HOSPITAL GENERAL DE OLUTA-ACAYUCAN",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
       "municipio": "",
       "tipoUnidad": "Primer Nivel",
       "diasSinReporte": 0,
