@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "04/12/2026 12:30",
+  "lastUpdated": "04/12/2026 13:30",
   "entities": [
     {
       "id": "BAJA CALIFORNIA SUR",
@@ -182,6 +182,15 @@
       "inventarioCompleto": 17.0
     },
     {
+      "id": "OAXACA",
+      "entidad": "OAXACA",
+      "metaClues": 37,
+      "cluesConInventario": 36,
+      "cluesMedicamentos": 36,
+      "cluesMaterialCuracion": 36,
+      "inventarioCompleto": 36.0
+    },
+    {
       "id": "CIUDAD DE MEXICO",
       "entidad": "CIUDAD DE MEXICO",
       "metaClues": 32,
@@ -198,15 +207,6 @@
       "cluesMedicamentos": 67,
       "cluesMaterialCuracion": 67,
       "inventarioCompleto": 67.0
-    },
-    {
-      "id": "OAXACA",
-      "entidad": "OAXACA",
-      "metaClues": 37,
-      "cluesConInventario": 34,
-      "cluesMedicamentos": 34,
-      "cluesMaterialCuracion": 34,
-      "inventarioCompleto": 34.0
     },
     {
       "id": "BAJA CALIFORNIA",
@@ -271,28 +271,8 @@
     },
     {
       "id": "nr-6",
-      "clues": "OCIMB000386",
-      "nombreUnidad": "HC TAMAZULAPAN",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-7",
       "clues": "OCIMB003401",
       "nombreUnidad": "HG POCHUTLA",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-8",
-      "clues": "OCIMB009561",
-      "nombreUnidad": "HC SAN PEDRO HUAMELULA",
       "entidad": "OAXACA",
       "municipio": "",
       "tipoUnidad": "Primer Nivel",
