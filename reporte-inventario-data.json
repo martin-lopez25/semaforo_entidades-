@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "04/12/2026 21:30",
+  "lastUpdated": "10/12/2026 09:30",
   "entities": [
     {
       "id": "BAJA CALIFORNIA SUR",
@@ -40,7 +40,7 @@
     {
       "id": "GUERRERO",
       "entidad": "GUERRERO",
-      "metaClues": 40,
+      "metaClues": 41,
       "cluesConInventario": 41,
       "cluesMedicamentos": 41,
       "cluesMaterialCuracion": 41,
