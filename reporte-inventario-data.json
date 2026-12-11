@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "11/12/2026 15:30",
+  "lastUpdated": "11/12/2026 16:30",
   "entities": [
     {
       "id": "BAJA CALIFORNIA SUR",
@@ -351,7 +351,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "11/12/2026 15:30"
+      "ultimaFechaRegistro": "11/12/2026 16:30"
     }
   ]
 }
