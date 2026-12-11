@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "11/12/2026 12:30",
+  "lastUpdated": "11/12/2026 13:30",
   "entities": [
     {
       "id": "BAJA CALIFORNIA SUR",
@@ -194,10 +194,10 @@
       "id": "OAXACA",
       "entidad": "OAXACA",
       "metaClues": 37,
-      "cluesConInventario": 31,
-      "cluesMedicamentos": 31,
-      "cluesMaterialCuracion": 31,
-      "inventarioCompleto": 31.0
+      "cluesConInventario": 32,
+      "cluesMedicamentos": 32,
+      "cluesMaterialCuracion": 32,
+      "inventarioCompleto": 32.0
     },
     {
       "id": "COLIMA",
@@ -351,16 +351,6 @@
     },
     {
       "id": "nr-14",
-      "clues": "OCIMB002100",
-      "nombreUnidad": "HG MARÍA LOMBARDO DE CASO",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-15",
       "clues": "OCIMB003401",
       "nombreUnidad": "HG POCHUTLA",
       "entidad": "OAXACA",
@@ -370,7 +360,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-16",
+      "id": "nr-15",
       "clues": "SRIMB001766",
       "nombreUnidad": "HOSPITAL GENERAL DE SAN LUIS RÍO COLORADO",
       "entidad": "SONORA",
@@ -380,7 +370,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-17",
+      "id": "nr-16",
       "clues": "VZIMB006146",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE TEZONAPA",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -401,7 +391,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "11/12/2026 12:30"
+      "ultimaFechaRegistro": "11/12/2026 13:30"
     },
     {
       "id": "inc-2",
@@ -413,7 +403,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "11/12/2026 12:30"
+      "ultimaFechaRegistro": "11/12/2026 13:30"
     }
   ]
 }
