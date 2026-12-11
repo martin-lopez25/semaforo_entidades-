@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "11/12/2026 14:30",
+  "lastUpdated": "11/12/2026 15:30",
   "entities": [
     {
       "id": "BAJA CALIFORNIA SUR",
@@ -54,6 +54,15 @@
       "cluesMedicamentos": 2,
       "cluesMaterialCuracion": 2,
       "inventarioCompleto": 2.0
+    },
+    {
+      "id": "MEXICO",
+      "entidad": "MEXICO",
+      "metaClues": 70,
+      "cluesConInventario": 70,
+      "cluesMedicamentos": 70,
+      "cluesMaterialCuracion": 70,
+      "inventarioCompleto": 70.0
     },
     {
       "id": "MICHOACAN DE OCAMPO",
@@ -123,9 +132,9 @@
       "entidad": "TAMAULIPAS",
       "metaClues": 18,
       "cluesConInventario": 18,
-      "cluesMedicamentos": 17,
+      "cluesMedicamentos": 18,
       "cluesMaterialCuracion": 18,
-      "inventarioCompleto": 17.5
+      "inventarioCompleto": 18.0
     },
     {
       "id": "TLAXCALA",
@@ -164,15 +173,6 @@
       "inventarioCompleto": 39.0
     },
     {
-      "id": "MEXICO",
-      "entidad": "MEXICO",
-      "metaClues": 70,
-      "cluesConInventario": 67,
-      "cluesMedicamentos": 67,
-      "cluesMaterialCuracion": 67,
-      "inventarioCompleto": 67.0
-    },
-    {
       "id": "SONORA",
       "entidad": "SONORA",
       "metaClues": 18,
@@ -194,10 +194,10 @@
       "id": "OAXACA",
       "entidad": "OAXACA",
       "metaClues": 37,
-      "cluesConInventario": 32,
-      "cluesMedicamentos": 32,
-      "cluesMaterialCuracion": 32,
-      "inventarioCompleto": 32.0
+      "cluesConInventario": 33,
+      "cluesMedicamentos": 33,
+      "cluesMaterialCuracion": 33,
+      "inventarioCompleto": 33.0
     },
     {
       "id": "COLIMA",
@@ -271,36 +271,6 @@
     },
     {
       "id": "nr-6",
-      "clues": "MCIMB002640",
-      "nombreUnidad": "HOSPITAL GENERAL IXTLAHUACA VALENTIN GÓMEZ FARÍAS",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-7",
-      "clues": "MCIMB006946",
-      "nombreUnidad": "H.G. DR. NICOLÁS SAN JUAN",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-8",
-      "clues": "MCIMB009174",
-      "nombreUnidad": "HOSPITAL GENERAL IXTAPAN DE LA SAL",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-9",
       "clues": "NTIMB002523",
       "nombreUnidad": "HOSPITAL BASICO COMUNITARIO DE TONDOROQUE",
       "entidad": "NAYARIT",
@@ -310,7 +280,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-10",
+      "id": "nr-7",
       "clues": "OCIMB000350",
       "nombreUnidad": "HC HOSPITAL INTEGRAL COMUNITARIO CHALCATONGO",
       "entidad": "OAXACA",
@@ -320,17 +290,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-11",
-      "clues": "OCIMB000386",
-      "nombreUnidad": "HC TAMAZULAPAN",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-12",
+      "id": "nr-8",
       "clues": "OCIMB000490",
       "nombreUnidad": "HG HUAJUAPAN ENF. MARÍA DEL PILAR SÁNCHEZ VILLAVICENCIO",
       "entidad": "OAXACA",
@@ -340,7 +300,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-13",
+      "id": "nr-9",
       "clues": "OCIMB001844",
       "nombreUnidad": "HG CUICATLAN DR. ALBERTO VARGAS MERINO",
       "entidad": "OAXACA",
@@ -350,7 +310,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-14",
+      "id": "nr-10",
       "clues": "OCIMB003401",
       "nombreUnidad": "HG POCHUTLA",
       "entidad": "OAXACA",
@@ -360,7 +320,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-15",
+      "id": "nr-11",
       "clues": "SRIMB001766",
       "nombreUnidad": "HOSPITAL GENERAL DE SAN LUIS RÍO COLORADO",
       "entidad": "SONORA",
@@ -370,7 +330,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-16",
+      "id": "nr-12",
       "clues": "VZIMB006146",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE TEZONAPA",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -391,19 +351,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "11/12/2026 14:30"
-    },
-    {
-      "id": "inc-2",
-      "clues": "TSIMB000082",
-      "nombreUnidad": "HOSPITAL INTEGRAL ALDAMA",
-      "entidad": "TAMAULIPAS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "motivoIncompleto": "Reporte incompleto",
-      "avanceMedicamentos": 100,
-      "avanceMaterial": 100,
-      "ultimaFechaRegistro": "11/12/2026 14:30"
+      "ultimaFechaRegistro": "11/12/2026 15:30"
     }
   ]
 }
