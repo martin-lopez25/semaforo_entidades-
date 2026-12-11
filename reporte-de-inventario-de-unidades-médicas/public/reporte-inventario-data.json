@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "10/12/2026 20:30",
+  "lastUpdated": "10/12/2026 21:30",
   "entities": [
     {
       "id": "CAMPECHE",
@@ -571,7 +571,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "10/12/2026 20:30"
+      "ultimaFechaRegistro": "10/12/2026 21:30"
     },
     {
       "id": "inc-2",
@@ -583,7 +583,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "10/12/2026 20:30"
+      "ultimaFechaRegistro": "10/12/2026 21:30"
     }
   ]
 }
