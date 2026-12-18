@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "18/12/2026 09:30",
+  "lastUpdated": "18/12/2026 10:30",
   "entities": [
     {
       "id": "BAJA CALIFORNIA SUR",
@@ -20,6 +20,15 @@
       "inventarioCompleto": 12.0
     },
     {
+      "id": "CHIAPAS",
+      "entidad": "CHIAPAS",
+      "metaClues": 40,
+      "cluesConInventario": 40,
+      "cluesMedicamentos": 40,
+      "cluesMaterialCuracion": 40,
+      "inventarioCompleto": 40.0
+    },
+    {
       "id": "COLIMA",
       "entidad": "COLIMA",
       "metaClues": 6,
@@ -36,6 +45,24 @@
       "cluesMedicamentos": 2,
       "cluesMaterialCuracion": 2,
       "inventarioCompleto": 2.0
+    },
+    {
+      "id": "MICHOACAN DE OCAMPO",
+      "entidad": "MICHOACAN DE OCAMPO",
+      "metaClues": 27,
+      "cluesConInventario": 27,
+      "cluesMedicamentos": 27,
+      "cluesMaterialCuracion": 27,
+      "inventarioCompleto": 27.0
+    },
+    {
+      "id": "MORELOS",
+      "entidad": "MORELOS",
+      "metaClues": 11,
+      "cluesConInventario": 11,
+      "cluesMedicamentos": 11,
+      "cluesMaterialCuracion": 11,
+      "inventarioCompleto": 11.0
     },
     {
       "id": "QUINTANA ROO",
@@ -65,40 +92,67 @@
       "inventarioCompleto": 21.0
     },
     {
-      "id": "ZACATECAS",
-      "entidad": "ZACATECAS",
-      "metaClues": 17,
-      "cluesConInventario": 17,
-      "cluesMedicamentos": 16,
-      "cluesMaterialCuracion": 17,
-      "inventarioCompleto": 16.5
-    },
-    {
-      "id": "CHIAPAS",
-      "entidad": "CHIAPAS",
-      "metaClues": 40,
-      "cluesConInventario": 38,
-      "cluesMedicamentos": 38,
-      "cluesMaterialCuracion": 38,
-      "inventarioCompleto": 38.0
-    },
-    {
-      "id": "TABASCO",
-      "entidad": "TABASCO",
-      "metaClues": 19,
+      "id": "SONORA",
+      "entidad": "SONORA",
+      "metaClues": 18,
       "cluesConInventario": 18,
       "cluesMedicamentos": 18,
       "cluesMaterialCuracion": 18,
       "inventarioCompleto": 18.0
     },
     {
+      "id": "TABASCO",
+      "entidad": "TABASCO",
+      "metaClues": 19,
+      "cluesConInventario": 19,
+      "cluesMedicamentos": 19,
+      "cluesMaterialCuracion": 19,
+      "inventarioCompleto": 19.0
+    },
+    {
+      "id": "ZACATECAS",
+      "entidad": "ZACATECAS",
+      "metaClues": 17,
+      "cluesConInventario": 17,
+      "cluesMedicamentos": 17,
+      "cluesMaterialCuracion": 17,
+      "inventarioCompleto": 17.0
+    },
+    {
+      "id": "OAXACA",
+      "entidad": "OAXACA",
+      "metaClues": 37,
+      "cluesConInventario": 36,
+      "cluesMedicamentos": 35,
+      "cluesMaterialCuracion": 36,
+      "inventarioCompleto": 35.5
+    },
+    {
       "id": "PUEBLA",
       "entidad": "PUEBLA",
       "metaClues": 53,
-      "cluesConInventario": 49,
-      "cluesMedicamentos": 49,
-      "cluesMaterialCuracion": 49,
-      "inventarioCompleto": 49.0
+      "cluesConInventario": 51,
+      "cluesMedicamentos": 51,
+      "cluesMaterialCuracion": 51,
+      "inventarioCompleto": 51.0
+    },
+    {
+      "id": "TAMAULIPAS",
+      "entidad": "TAMAULIPAS",
+      "metaClues": 18,
+      "cluesConInventario": 17,
+      "cluesMedicamentos": 17,
+      "cluesMaterialCuracion": 17,
+      "inventarioCompleto": 17.0
+    },
+    {
+      "id": "NAYARIT",
+      "entidad": "NAYARIT",
+      "metaClues": 14,
+      "cluesConInventario": 13,
+      "cluesMedicamentos": 13,
+      "cluesMaterialCuracion": 13,
+      "inventarioCompleto": 13.0
     },
     {
       "id": "TLAXCALA",
@@ -110,103 +164,49 @@
       "inventarioCompleto": 11.0
     },
     {
-      "id": "SONORA",
-      "entidad": "SONORA",
-      "metaClues": 18,
-      "cluesConInventario": 15,
-      "cluesMedicamentos": 15,
-      "cluesMaterialCuracion": 15,
-      "inventarioCompleto": 15.0
-    },
-    {
-      "id": "TAMAULIPAS",
-      "entidad": "TAMAULIPAS",
-      "metaClues": 18,
-      "cluesConInventario": 15,
-      "cluesMedicamentos": 15,
-      "cluesMaterialCuracion": 15,
-      "inventarioCompleto": 15.0
-    },
-    {
       "id": "MEXICO",
       "entidad": "MEXICO",
       "metaClues": 70,
-      "cluesConInventario": 57,
-      "cluesMedicamentos": 57,
-      "cluesMaterialCuracion": 57,
-      "inventarioCompleto": 57.0
-    },
-    {
-      "id": "OAXACA",
-      "entidad": "OAXACA",
-      "metaClues": 37,
-      "cluesConInventario": 30,
-      "cluesMedicamentos": 29,
-      "cluesMaterialCuracion": 30,
-      "inventarioCompleto": 29.5
-    },
-    {
-      "id": "MICHOACAN DE OCAMPO",
-      "entidad": "MICHOACAN DE OCAMPO",
-      "metaClues": 27,
-      "cluesConInventario": 21,
-      "cluesMedicamentos": 21,
-      "cluesMaterialCuracion": 21,
-      "inventarioCompleto": 21.0
-    },
-    {
-      "id": "BAJA CALIFORNIA",
-      "entidad": "BAJA CALIFORNIA",
-      "metaClues": 9,
-      "cluesConInventario": 6,
-      "cluesMedicamentos": 6,
-      "cluesMaterialCuracion": 6,
-      "inventarioCompleto": 6.0
-    },
-    {
-      "id": "NAYARIT",
-      "entidad": "NAYARIT",
-      "metaClues": 14,
-      "cluesConInventario": 9,
-      "cluesMedicamentos": 9,
-      "cluesMaterialCuracion": 9,
-      "inventarioCompleto": 9.0
+      "cluesConInventario": 62,
+      "cluesMedicamentos": 62,
+      "cluesMaterialCuracion": 62,
+      "inventarioCompleto": 62.0
     },
     {
       "id": "VERACRUZ DE IGNACIO DE LA LLAVE",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
       "metaClues": 55,
-      "cluesConInventario": 33,
-      "cluesMedicamentos": 33,
-      "cluesMaterialCuracion": 33,
-      "inventarioCompleto": 33.0
+      "cluesConInventario": 44,
+      "cluesMedicamentos": 44,
+      "cluesMaterialCuracion": 44,
+      "inventarioCompleto": 44.0
+    },
+    {
+      "id": "BAJA CALIFORNIA",
+      "entidad": "BAJA CALIFORNIA",
+      "metaClues": 9,
+      "cluesConInventario": 7,
+      "cluesMedicamentos": 7,
+      "cluesMaterialCuracion": 7,
+      "inventarioCompleto": 7.0
     },
     {
       "id": "GUERRERO",
       "entidad": "GUERRERO",
       "metaClues": 41,
-      "cluesConInventario": 15,
-      "cluesMedicamentos": 15,
-      "cluesMaterialCuracion": 15,
-      "inventarioCompleto": 15.0
-    },
-    {
-      "id": "MORELOS",
-      "entidad": "MORELOS",
-      "metaClues": 11,
-      "cluesConInventario": 2,
-      "cluesMedicamentos": 2,
-      "cluesMaterialCuracion": 2,
-      "inventarioCompleto": 2.0
+      "cluesConInventario": 29,
+      "cluesMedicamentos": 29,
+      "cluesMaterialCuracion": 29,
+      "inventarioCompleto": 29.0
     },
     {
       "id": "CIUDAD DE MEXICO",
       "entidad": "CIUDAD DE MEXICO",
       "metaClues": 32,
-      "cluesConInventario": 5,
-      "cluesMedicamentos": 5,
-      "cluesMaterialCuracion": 5,
-      "inventarioCompleto": 5.0
+      "cluesConInventario": 10,
+      "cluesMedicamentos": 10,
+      "cluesMaterialCuracion": 10,
+      "inventarioCompleto": 10.0
     },
     {
       "id": "HIDALGO",
@@ -221,16 +221,6 @@
   "notReported": [
     {
       "id": "nr-1",
-      "clues": "BCIMB000010",
-      "nombreUnidad": "HOSPITAL GENERAL DE ENSENADA",
-      "entidad": "BAJA CALIFORNIA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-2",
       "clues": "BCIMB000676",
       "nombreUnidad": "HOSPITAL GENERAL DE TECATE",
       "entidad": "BAJA CALIFORNIA",
@@ -240,7 +230,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-3",
+      "id": "nr-2",
       "clues": "BCIMB001422",
       "nombreUnidad": "HOSPITAL GENERAL PLAYAS DE ROSARITO",
       "entidad": "BAJA CALIFORNIA",
@@ -250,27 +240,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-4",
-      "clues": "CSIMB001300",
-      "nombreUnidad": "H. B. C. DE LAS MARGARITAS",
-      "entidad": "CHIAPAS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-5",
-      "clues": "CSIMB006113",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO DE OXCHUC",
-      "entidad": "CHIAPAS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-6",
+      "id": "nr-3",
       "clues": "DFIMB000026",
       "nombreUnidad": "HOSPITAL PEDIÁTRICO AZCAPOTZALCO",
       "entidad": "CIUDAD DE MEXICO",
@@ -280,7 +250,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-7",
+      "id": "nr-4",
       "clues": "DFIMB000031",
       "nombreUnidad": "HOSPITAL MATERNO INFANTIL DR. NICOLÁS M. CEDILLO",
       "entidad": "CIUDAD DE MEXICO",
@@ -290,7 +260,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-8",
+      "id": "nr-5",
       "clues": "DFIMB000183",
       "nombreUnidad": "HOSPITAL PEDIÁTRICO COYOACÁN",
       "entidad": "CIUDAD DE MEXICO",
@@ -300,7 +270,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-9",
+      "id": "nr-6",
       "clues": "DFIMB000410",
       "nombreUnidad": "HOSPITAL PEDIÁTRICO SAN JUAN DE ARAGÓN",
       "entidad": "CIUDAD DE MEXICO",
@@ -310,37 +280,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-10",
-      "clues": "DFIMB000422",
-      "nombreUnidad": "HOSPITAL PEDIÁTRICO VILLA",
-      "entidad": "CIUDAD DE MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-11",
-      "clues": "DFIMB000434",
-      "nombreUnidad": "HOSPITAL MATERNO INFANTIL CUAUTEPEC",
-      "entidad": "CIUDAD DE MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-12",
-      "clues": "DFIMB000451",
-      "nombreUnidad": "HOSPITAL GENERAL VILLA",
-      "entidad": "CIUDAD DE MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-13",
+      "id": "nr-7",
       "clues": "DFIMB000760",
       "nombreUnidad": "HOSPITAL PEDIÁTRICO IZTACALCO",
       "entidad": "CIUDAD DE MEXICO",
@@ -350,7 +290,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-14",
+      "id": "nr-8",
       "clues": "DFIMB000830",
       "nombreUnidad": "HOSPITAL PEDIÁTRICO IZTAPALAPA",
       "entidad": "CIUDAD DE MEXICO",
@@ -360,17 +300,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-15",
-      "clues": "DFIMB000842",
-      "nombreUnidad": "HOSPITAL GENERAL IZTAPALAPA",
-      "entidad": "CIUDAD DE MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-16",
+      "id": "nr-9",
       "clues": "DFIMB001064",
       "nombreUnidad": "HOSPITAL MATERNO INFANTIL MAGDALENA CONTRERAS",
       "entidad": "CIUDAD DE MEXICO",
@@ -380,7 +310,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-17",
+      "id": "nr-10",
       "clues": "DFIMB001151",
       "nombreUnidad": "HOSPITAL GENERAL MILPA ALTA",
       "entidad": "CIUDAD DE MEXICO",
@@ -390,7 +320,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-18",
+      "id": "nr-11",
       "clues": "DFIMB001385",
       "nombreUnidad": "HOSPITAL MATERNO INFANTIL TLÁHUAC",
       "entidad": "CIUDAD DE MEXICO",
@@ -400,7 +330,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-19",
+      "id": "nr-12",
       "clues": "DFIMB001694",
       "nombreUnidad": "CLÍNICA HOSPITAL DE ESPECIALIDADES TOXICOLÓGICAS XOCHIMILCO",
       "entidad": "CIUDAD DE MEXICO",
@@ -410,7 +340,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-20",
+      "id": "nr-13",
       "clues": "DFIMB001822",
       "nombreUnidad": "HOSPITAL GENERAL XOCO",
       "entidad": "CIUDAD DE MEXICO",
@@ -420,7 +350,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-21",
+      "id": "nr-14",
       "clues": "DFIMB001921",
       "nombreUnidad": "HOSPITAL PEDIÁTRICO PERALVILLO",
       "entidad": "CIUDAD DE MEXICO",
@@ -430,7 +360,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-22",
+      "id": "nr-15",
       "clues": "DFIMB001933",
       "nombreUnidad": "HOSPITAL GENERAL DR. GREGORIO SALAS FLORES",
       "entidad": "CIUDAD DE MEXICO",
@@ -440,7 +370,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-23",
+      "id": "nr-16",
       "clues": "DFIMB002003",
       "nombreUnidad": "HOSPITAL PEDIÁTRICO TACUBAYA",
       "entidad": "CIUDAD DE MEXICO",
@@ -450,7 +380,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-24",
+      "id": "nr-17",
       "clues": "DFIMB002015",
       "nombreUnidad": "HOSPITAL PEDIÁTRICO LEGARIA",
       "entidad": "CIUDAD DE MEXICO",
@@ -460,7 +390,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-25",
+      "id": "nr-18",
       "clues": "DFIMB002020",
       "nombreUnidad": "HOSPITAL GENERAL DR. RUBÉN LEÑERO",
       "entidad": "CIUDAD DE MEXICO",
@@ -470,7 +400,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-26",
+      "id": "nr-19",
       "clues": "DFIMB002085",
       "nombreUnidad": "CLÍNICA HOSPITAL DE ESPECIALIDADES TOXICOLÓGICAS VENUSTIANO CARRANZA",
       "entidad": "CIUDAD DE MEXICO",
@@ -480,7 +410,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-27",
+      "id": "nr-20",
       "clues": "DFIMB002090",
       "nombreUnidad": "HOSPITAL MATERNO INFANTIL INGUARÁN",
       "entidad": "CIUDAD DE MEXICO",
@@ -490,17 +420,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-28",
-      "clues": "DFIMB002266",
-      "nombreUnidad": "HOSPITAL DE ESPECIALIDADES DE LA CIUDAD DE MEXICO DR. BELISARIO DOMÍNGUEZ",
-      "entidad": "CIUDAD DE MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-29",
+      "id": "nr-21",
       "clues": "DFIMB002341",
       "nombreUnidad": "HOSPITAL GENERAL TOPILEJO",
       "entidad": "CIUDAD DE MEXICO",
@@ -510,7 +430,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-30",
+      "id": "nr-22",
       "clues": "DFIMB002435",
       "nombreUnidad": "HOSPITAL GENERAL DE CUAJIMALPA",
       "entidad": "CIUDAD DE MEXICO",
@@ -520,7 +440,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-31",
+      "id": "nr-23",
       "clues": "DFIMB002575",
       "nombreUnidad": "HOSPITAL GENERAL DR. ENRIQUE CABRERA",
       "entidad": "CIUDAD DE MEXICO",
@@ -530,7 +450,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-32",
+      "id": "nr-24",
       "clues": "DFIMB002674",
       "nombreUnidad": "HOSPITAL GENERAL AJUSCO MEDIO",
       "entidad": "CIUDAD DE MEXICO",
@@ -540,7 +460,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-33",
+      "id": "nr-25",
       "clues": "GRIMB000024",
       "nombreUnidad": "HOSP. GRAL. RENACIMIENTO",
       "entidad": "GUERRERO",
@@ -550,7 +470,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-34",
+      "id": "nr-26",
       "clues": "GRIMB000934",
       "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO ALCOZAUCA DE GUERRERO",
       "entidad": "GUERRERO",
@@ -560,17 +480,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-35",
-      "clues": "GRIMB001120",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO ARCELIA",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-36",
+      "id": "nr-27",
       "clues": "GRIMB001436",
       "nombreUnidad": "DR. JUVENTINO RODRÍGUEZ GARCÍA",
       "entidad": "GUERRERO",
@@ -580,17 +490,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-37",
-      "clues": "GRIMB002030",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO COAHUAYUTLA DE GUERRERO",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-38",
+      "id": "nr-28",
       "clues": "GRIMB002170",
       "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO COPALA",
       "entidad": "GUERRERO",
@@ -600,37 +500,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-39",
-      "clues": "GRIMB002812",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO CUAJINICUILAPA",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-40",
-      "clues": "GRIMB003705",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO TLACOTEPEC",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-41",
-      "clues": "GRIMB004096",
-      "nombreUnidad": "DR. JORGE SOBERON ACEVEDO",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-42",
+      "id": "nr-29",
       "clues": "GRIMB004311",
       "nombreUnidad": "DR. BERNARDO SEPULVEDA GUTIÉRREZ",
       "entidad": "GUERRERO",
@@ -640,47 +510,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-43",
-      "clues": "GRIMB004574",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO MALINALTEPEC",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-44",
-      "clues": "GRIMB005163",
-      "nombreUnidad": "HOSPITAL GENERAL OMETEPEC",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-45",
-      "clues": "GRIMB005320",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO PETATLAN",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-46",
-      "clues": "GRIMB005566",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO QUECHULTENANGO",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-47",
+      "id": "nr-30",
       "clues": "GRIMB006370",
       "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO TECPAN DE GALEANA",
       "entidad": "GUERRERO",
@@ -690,27 +520,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-48",
-      "clues": "GRIMB006983",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO TIXTLA DE GUERRERO",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-49",
-      "clues": "GRIMB007712",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO XOCHIHUEHUETLAN",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-50",
+      "id": "nr-31",
       "clues": "GRIMB007753",
       "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO XOCHISTLÁHUACA",
       "entidad": "GUERRERO",
@@ -720,17 +530,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-51",
-      "clues": "GRIMB008890",
-      "nombreUnidad": "HOSPITAL DE LA MADRE Y EL NIÑO INDIGENA GUERRERENSE",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-52",
+      "id": "nr-32",
       "clues": "GRIMB008902",
       "nombreUnidad": "HOSPITAL DE LA MADRE Y EL NIÑO GUERRERENSE",
       "entidad": "GUERRERO",
@@ -740,17 +540,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-53",
-      "clues": "GRIMB008926",
-      "nombreUnidad": "HOSPITAL GENERAL DE ACAPULCO",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-54",
+      "id": "nr-33",
       "clues": "GRIMB009030",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD SAN MARCOS",
       "entidad": "GUERRERO",
@@ -760,7 +550,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-55",
+      "id": "nr-34",
       "clues": "GRIMB009042",
       "nombreUnidad": "HOSPITAL GENERAL REGIONAL DR. GUILLERMO SOBERÓN ACEVEDO",
       "entidad": "GUERRERO",
@@ -770,17 +560,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-56",
-      "clues": "GRIMB009486",
-      "nombreUnidad": "HOSPITAL GENERAL CHILAPA DE ÁLVAREZ PZC",
-      "entidad": "GUERRERO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-57",
+      "id": "nr-35",
       "clues": "GRIMB010285",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE HUAMUXTITLÁN",
       "entidad": "GUERRERO",
@@ -790,7 +570,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-58",
+      "id": "nr-36",
       "clues": "GRIMB010401",
       "nombreUnidad": "HG ADOLFO PRIETO",
       "entidad": "GUERRERO",
@@ -800,7 +580,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-59",
+      "id": "nr-37",
       "clues": "HGIMB000151",
       "nombreUnidad": "HOSPITAL GENERAL ACTOPAN",
       "entidad": "HIDALGO",
@@ -810,7 +590,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-60",
+      "id": "nr-38",
       "clues": "HGIMB000431",
       "nombreUnidad": "HOSPITAL INTEGRAL ATLAPEXCO",
       "entidad": "HIDALGO",
@@ -820,7 +600,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-61",
+      "id": "nr-39",
       "clues": "HGIMB001394",
       "nombreUnidad": "HOSPITAL GENERAL HUICHAPAN",
       "entidad": "HIDALGO",
@@ -830,7 +610,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-62",
+      "id": "nr-40",
       "clues": "HGIMB001481",
       "nombreUnidad": "HOSPITAL GENERAL DEL VALLE DEL MEZQUITAL IXMIQUILPAN",
       "entidad": "HIDALGO",
@@ -840,7 +620,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-63",
+      "id": "nr-41",
       "clues": "HGIMB001686",
       "nombreUnidad": "HOSPITAL INTEGRAL JACALA",
       "entidad": "HIDALGO",
@@ -850,7 +630,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-64",
+      "id": "nr-42",
       "clues": "HGIMB002036",
       "nombreUnidad": "HOSPITAL INTEGRAL CINTA LARGA",
       "entidad": "HIDALGO",
@@ -860,7 +640,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-65",
+      "id": "nr-43",
       "clues": "HGIMB002304",
       "nombreUnidad": "HOSPITAL GENERAL PACHUCA",
       "entidad": "HIDALGO",
@@ -870,7 +650,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-66",
+      "id": "nr-44",
       "clues": "HGIMB002572",
       "nombreUnidad": "HOSPITAL REGIONAL OTOMI TEPEHUA",
       "entidad": "HIDALGO",
@@ -880,7 +660,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-67",
+      "id": "nr-45",
       "clues": "HGIMB004561",
       "nombreUnidad": "HOSPITAL ZIMAPÁN",
       "entidad": "HIDALGO",
@@ -890,7 +670,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-68",
+      "id": "nr-46",
       "clues": "HGIMB004573",
       "nombreUnidad": "HOSPITAL MATERNO INFANTIL",
       "entidad": "HIDALGO",
@@ -900,7 +680,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-69",
+      "id": "nr-47",
       "clues": "HGIMB004795",
       "nombreUnidad": "HOSPITAL INTEGRAL DE TLANCHINOL",
       "entidad": "HIDALGO",
@@ -910,7 +690,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-70",
+      "id": "nr-48",
       "clues": "HGIMB004800",
       "nombreUnidad": "HOSPITAL GENERAL DE APAN",
       "entidad": "HIDALGO",
@@ -920,7 +700,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-71",
+      "id": "nr-49",
       "clues": "HGIMB004812",
       "nombreUnidad": "HOSPITAL GENERAL DE LA HUASTECA",
       "entidad": "HIDALGO",
@@ -930,7 +710,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-72",
+      "id": "nr-50",
       "clues": "HGIMB004824",
       "nombreUnidad": "HOSPITAL GENERAL TULA",
       "entidad": "HIDALGO",
@@ -940,7 +720,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-73",
+      "id": "nr-51",
       "clues": "HGIMB004841",
       "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO HUEHUETLA",
       "entidad": "HIDALGO",
@@ -950,7 +730,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-74",
+      "id": "nr-52",
       "clues": "HGIMB004952",
       "nombreUnidad": "HOSPITAL IMSS BIENESTAR METZTITLÁN",
       "entidad": "HIDALGO",
@@ -960,7 +740,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-75",
+      "id": "nr-53",
       "clues": "HGIMB005005",
       "nombreUnidad": "HOSPITAL GENERAL DE TULANCINGO",
       "entidad": "HIDALGO",
@@ -970,7 +750,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-76",
+      "id": "nr-54",
       "clues": "HGIMB005034",
       "nombreUnidad": "VILLA OCARANZA",
       "entidad": "HIDALGO",
@@ -980,7 +760,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-77",
+      "id": "nr-55",
       "clues": "MCIMB002005",
       "nombreUnidad": "H.G. DR. JOSÉ MARÍA RODRÍGUEZ",
       "entidad": "MEXICO",
@@ -990,17 +770,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-78",
-      "clues": "MCIMB002331",
-      "nombreUnidad": "HOSPITAL SANTOS DEGOLLADO BICENTENARIO",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-79",
+      "id": "nr-56",
       "clues": "MCIMB002874",
       "nombreUnidad": "HOSPITAL MUNICIPAL XALATLACO MARIANO MATAMOROS",
       "entidad": "MEXICO",
@@ -1010,27 +780,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-80",
-      "clues": "MCIMB006181",
-      "nombreUnidad": "HM TEPETLIXPA HERMENEGILDO GALEANA, BICENTENARIO",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-81",
-      "clues": "MCIMB007960",
-      "nombreUnidad": "HOSPITAL MUNICIPAL SAN JUAN ZITLALTEPEC",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-82",
+      "id": "nr-57",
       "clues": "MCIMB009145",
       "nombreUnidad": "CENTRO MÉDICO LIC. ADOLFO LÓPEZ MATEOS",
       "entidad": "MEXICO",
@@ -1040,7 +790,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-83",
+      "id": "nr-58",
       "clues": "MCIMB009174",
       "nombreUnidad": "HOSPITAL GENERAL IXTAPAN DE LA SAL",
       "entidad": "MEXICO",
@@ -1050,17 +800,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-84",
-      "clues": "MCIMB009425",
-      "nombreUnidad": "HOSPITAL MUNICIPAL LERMA",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-85",
+      "id": "nr-59",
       "clues": "MCIMB009775",
       "nombreUnidad": "HOSPITAL GENERAL DE AXAPUSCO",
       "entidad": "MEXICO",
@@ -1070,7 +810,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-86",
+      "id": "nr-60",
       "clues": "MCIMB010224",
       "nombreUnidad": "HOSPITAL MUNICIPAL DE CHICONCUAC",
       "entidad": "MEXICO",
@@ -1080,7 +820,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-87",
+      "id": "nr-61",
       "clues": "MCIMB011986",
       "nombreUnidad": "HOSPITAL MATERNO INFANTIL CHALCO JOSÉFA ORTÍZ DE DOMÍNGUEZ",
       "entidad": "MEXICO",
@@ -1090,7 +830,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-88",
+      "id": "nr-62",
       "clues": "MCIMB012073",
       "nombreUnidad": "HOSPITAL GENERAL HUEYPOXTLA HERMENEGILDO GALEANA BICENTENARIO",
       "entidad": "MEXICO",
@@ -1100,177 +840,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-89",
-      "clues": "MCIMB012271",
-      "nombreUnidad": "H.G. VALENTÍN GÓMEZ FARÍAS (SAN FRANCISCO ZENTLALPAN)",
-      "entidad": "MEXICO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-90",
-      "clues": "MNIMB000650",
-      "nombreUnidad": "HOSPITAL GENERAL DE CHERÁN",
-      "entidad": "MICHOACAN DE OCAMPO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-91",
-      "clues": "MNIMB001420",
-      "nombreUnidad": "HOSPITAL PSIQUIATRICO \"DR. JOSÉ TORRES OROZCO\"",
-      "entidad": "MICHOACAN DE OCAMPO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-92",
-      "clues": "MNIMB002774",
-      "nombreUnidad": "HOSPITAL GENERAL DR. PEDRO DANIEL MARTÍNEZ",
-      "entidad": "MICHOACAN DE OCAMPO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-93",
-      "clues": "MNIMB003013",
-      "nombreUnidad": "HOSPITAL GENERAL ZITACUARO",
-      "entidad": "MICHOACAN DE OCAMPO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-94",
-      "clues": "MNIMB003911",
-      "nombreUnidad": "HOSPITAL GENERAL MARAVATIO",
-      "entidad": "MICHOACAN DE OCAMPO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-95",
-      "clues": "MNIMB003964",
-      "nombreUnidad": "HOSPITAL GENERAL LOS REYES",
-      "entidad": "MICHOACAN DE OCAMPO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-96",
-      "clues": "MSIMB000386",
-      "nombreUnidad": "HG DE CUERNAVACA DR. JOSE G. PARRES",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-97",
-      "clues": "MSIMB000806",
-      "nombreUnidad": "HG DE JOJUTLA DR. ERNESTO MEANA SAN ROMÁN",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-98",
-      "clues": "MSIMB001243",
-      "nombreUnidad": "HG DE TETECALA DR. RODOLFO BECERRIL DE LA PAZ",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-99",
-      "clues": "MSIMB001820",
-      "nombreUnidad": "HC PUENTE DE IXTLA DR. FERNANDO R. VIZCARRA",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-100",
-      "clues": "MSIMB001844",
-      "nombreUnidad": "HOSPITAL DE LA MUJER",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-101",
-      "clues": "MSIMB001856",
-      "nombreUnidad": "HOSPITAL GENERAL DE TEMIXCO",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-102",
-      "clues": "MSIMB001861",
-      "nombreUnidad": "HC DE OCUITUCO",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-103",
-      "clues": "MSIMB002112",
-      "nombreUnidad": "HC DE JONACATEPEC",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-104",
-      "clues": "MSIMB002235",
-      "nombreUnidad": "HOSPITAL DEL NIÑO MORELENSE",
-      "entidad": "MORELOS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-105",
-      "clues": "NTIMB000353",
-      "nombreUnidad": "HOSPITAL INTEGRAL IXTLÁN DEL RÍO",
-      "entidad": "NAYARIT",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-106",
+      "id": "nr-63",
       "clues": "NTIMB000510",
       "nombreUnidad": "HOSPITAL MIXTO JESÚS MARÍA",
       "entidad": "NAYARIT",
@@ -1280,67 +850,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-107",
-      "clues": "NTIMB001246",
-      "nombreUnidad": "HOSPITAL CIVIL DR. ANTONIO GONZÁLEZ GUEVARA",
-      "entidad": "NAYARIT",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-108",
-      "clues": "NTIMB002523",
-      "nombreUnidad": "HOSPITAL BASICO COMUNITARIO DE TONDOROQUE",
-      "entidad": "NAYARIT",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-109",
-      "clues": "NTIMB002622",
-      "nombreUnidad": "HOSPITAL BÁSICO COMUNITARIO DE COMPOSTELA",
-      "entidad": "NAYARIT",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-110",
-      "clues": "OCIMB000350",
-      "nombreUnidad": "HC HOSPITAL INTEGRAL COMUNITARIO CHALCATONGO",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-111",
-      "clues": "OCIMB000386",
-      "nombreUnidad": "HC TAMAZULAPAN",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-112",
-      "clues": "OCIMB000490",
-      "nombreUnidad": "HG HUAJUAPAN ENF. MARÍA DEL PILAR SÁNCHEZ VILLAVICENCIO",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-113",
+      "id": "nr-64",
       "clues": "OCIMB009071",
       "nombreUnidad": "HG PUTLA AMIGO DE LA NIÑEZ Y DE LA MADRE",
       "entidad": "OAXACA",
@@ -1350,37 +860,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-114",
-      "clues": "OCIMB009561",
-      "nombreUnidad": "HC SAN PEDRO HUAMELULA",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-115",
-      "clues": "OCIMB009643",
-      "nombreUnidad": "IXTLÁN DE JUÁREZ",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-116",
-      "clues": "OCIMB009660",
-      "nombreUnidad": "HOSPITAL GENERAL DE SAN JUAN BAUTISTA TUXTEPEC",
-      "entidad": "OAXACA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-117",
+      "id": "nr-65",
       "clues": "PLIMB000602",
       "nombreUnidad": "HOSPITAL COMUNITARIO CUYOACO",
       "entidad": "PUEBLA",
@@ -1390,27 +870,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-118",
-      "clues": "PLIMB001121",
-      "nombreUnidad": "HOSPITAL COMUNITARIO HUEHUETLA",
-      "entidad": "PUEBLA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-119",
-      "clues": "PLIMB005321",
-      "nombreUnidad": "HOSPITAL GENERAL DE HUEJOTZINGO",
-      "entidad": "PUEBLA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-120",
+      "id": "nr-66",
       "clues": "PLIMB007416",
       "nombreUnidad": "HOSPITAL INTEGRAL VENUSTIANO CARRANZA",
       "entidad": "PUEBLA",
@@ -1420,47 +880,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-121",
-      "clues": "SRIMB000453",
-      "nombreUnidad": "HOSPITAL GENERAL CD. OBREGÓN",
-      "entidad": "SONORA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-122",
-      "clues": "SRIMB001351",
-      "nombreUnidad": "HOSPITAL COMUNITARIO MOCTEZUMA",
-      "entidad": "SONORA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-123",
-      "clues": "SRIMB001561",
-      "nombreUnidad": "HOSPITAL GENERAL NOGALES",
-      "entidad": "SONORA",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-124",
-      "clues": "TCIMB000791",
-      "nombreUnidad": "HOSPITAL REGIONAL DE ALTA ESPECIALIDAD DR. JUAN GRAHAM CASASUS",
-      "entidad": "TABASCO",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-125",
+      "id": "nr-67",
       "clues": "TLIMB002100",
       "nombreUnidad": "HOSPITAL GENERAL DE NATIVITAS",
       "entidad": "TLAXCALA",
@@ -1470,27 +890,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-126",
-      "clues": "TSIMB001260",
-      "nombreUnidad": "HOSPITAL GENERAL REYNOSA DR. JOSÉ MARÍA CANTÚ GARZA",
-      "entidad": "TAMAULIPAS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-127",
-      "clues": "TSIMB001943",
-      "nombreUnidad": "HOSPITAL GENERAL CIVIL VICTORIA DR. JOSÉ MACÍAS HERNÁNDEZ",
-      "entidad": "TAMAULIPAS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-128",
+      "id": "nr-68",
       "clues": "TSIMB002520",
       "nombreUnidad": "HOSPITAL GENERAL DE TAMPICO DR. CARLOS CANSECO",
       "entidad": "TAMAULIPAS",
@@ -1500,7 +900,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-129",
+      "id": "nr-69",
       "clues": "VZIMB000254",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE ALVARADO",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1510,47 +910,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-130",
-      "clues": "VZIMB001922",
-      "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE  HUAYACOCOTLA",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-131",
-      "clues": "VZIMB002120",
-      "nombreUnidad": "HOSPITAL COMUNITARIO DE IXHUATLAN DEL SURESTE",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-132",
-      "clues": "VZIMB002354",
-      "nombreUnidad": "INSTITUTO VERACRUZANO DE SALUD MENTAL DR. RAFAEL VELASCO FERNANDEZ",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-133",
-      "clues": "VZIMB003322",
-      "nombreUnidad": "HOSPITAL GENERAL PANUCO DR. MANUEL I ÁVILA",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-134",
+      "id": "nr-70",
       "clues": "VZIMB003491",
       "nombreUnidad": "HOSPITAL GENERAL PAPANTLA  DR. JOSÉ BUILL BELENGUER",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1560,7 +920,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-135",
+      "id": "nr-71",
       "clues": "VZIMB003870",
       "nombreUnidad": "HOSPITAL REGIONAL RÍO BLANCO",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1570,17 +930,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-136",
-      "clues": "VZIMB004384",
-      "nombreUnidad": "HOSPITAL GENERAL TANTOYUCA",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-137",
+      "id": "nr-72",
       "clues": "VZIMB004944",
       "nombreUnidad": "HOSPITAL GENERAL DE  TIERRA BLANCA JESÚS GARCÍA CORONA",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1590,37 +940,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-138",
-      "clues": "VZIMB005306",
-      "nombreUnidad": "HOSPITAL DE LA COMUNIDAD TLAPACOYAN",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-139",
-      "clues": "VZIMB005393",
-      "nombreUnidad": "HOSPITAL GENERAL TUXPAN DR. EMILIO ALCAZAR",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-140",
-      "clues": "VZIMB005533",
-      "nombreUnidad": "HOSPITAL DE ALTA ESPECIALIDAD DE VERACRUZ",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-141",
+      "id": "nr-73",
       "clues": "VZIMB006023",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD LA LAGUNA  POBLADO 6",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1630,7 +950,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-142",
+      "id": "nr-74",
       "clues": "VZIMB006105",
       "nombreUnidad": "HOSPITAL GENERAL DE CARDEL",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1640,17 +960,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-143",
-      "clues": "VZIMB006122",
-      "nombreUnidad": "HOSPITAL COMUNITARIO DE TONALAPAN",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-144",
+      "id": "nr-75",
       "clues": "VZIMB006134",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE TLAQUILPAN VISTA HERMOSA",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1660,17 +970,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-145",
-      "clues": "VZIMB006151",
-      "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE LLANO DE EN MEDIO",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-146",
+      "id": "nr-76",
       "clues": "VZIMB006192",
       "nombreUnidad": "HOSPITAL GENERAL TLALIXCOYAN",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1680,7 +980,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-147",
+      "id": "nr-77",
       "clues": "VZIMB007365",
       "nombreUnidad": "HOSPITAL GENERAL DE  BOCA DEL RIO",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1690,17 +990,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-148",
-      "clues": "VZIMB007575",
-      "nombreUnidad": "HOSPITAL GENERAL ISLA",
-      "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "diasSinReporte": 0,
-      "ultimaFechaRegistro": "Sin registro en ciclo actual"
-    },
-    {
-      "id": "nr-149",
+      "id": "nr-78",
       "clues": "VZIMB007592",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE LAS CHOAPAS",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1710,7 +1000,7 @@
       "ultimaFechaRegistro": "Sin registro en ciclo actual"
     },
     {
-      "id": "nr-150",
+      "id": "nr-79",
       "clues": "VZIMB007860",
       "nombreUnidad": "HOSPITAL DE LA COMUNIDAD DE JOSÉ AZUETA",
       "entidad": "VERACRUZ DE IGNACIO DE LA LLAVE",
@@ -1731,19 +1021,7 @@
       "motivoIncompleto": "Reporte incompleto",
       "avanceMedicamentos": 100,
       "avanceMaterial": 100,
-      "ultimaFechaRegistro": "18/12/2026 09:30"
-    },
-    {
-      "id": "inc-2",
-      "clues": "ZSIMB002015",
-      "nombreUnidad": "HOSPITAL COMUNITARIO SOMBRERETE",
-      "entidad": "ZACATECAS",
-      "municipio": "",
-      "tipoUnidad": "Primer Nivel",
-      "motivoIncompleto": "Reporte incompleto",
-      "avanceMedicamentos": 100,
-      "avanceMaterial": 100,
-      "ultimaFechaRegistro": "18/12/2026 09:30"
+      "ultimaFechaRegistro": "18/12/2026 10:30"
     }
   ]
 }
